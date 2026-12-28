@@ -1,31 +1,31 @@
 {
-  "version": "2026.12.27.2036",
-  "created_at": "2026-12-27T20:36:23.588306Z",
+  "version": "2026.12.28.0506",
+  "created_at": "2026-12-28T05:06:24.199967Z",
   "stout_min_version": "0.1.0",
   "indexes": {
     "formulas": {
-      "count": 8806,
-      "db_sha256": "d225e0889032585ff24a490431748faeb133053b53619c1da628c82cbe1c88d6",
-      "db_size": 2931857,
-      "updated_at": "2026-12-27T20:36:13.235786Z"
+      "count": 8809,
+      "db_sha256": "6f1ddc7786f27c3ed02fb6f207f96a4971ec2597c0face4a6d6c3e36188da409",
+      "db_size": 2929734,
+      "updated_at": "2026-12-28T05:06:16.326421Z"
     },
     "casks": {
-      "count": 7975,
-      "db_sha256": "cf0c58f6d4c7b47413f8a895389c4b39e877ceee43f1ddeac5c39f3c8231a188",
-      "db_size": 1991118,
-      "updated_at": "2026-12-27T20:36:18.319822Z"
+      "count": 7978,
+      "db_sha256": "57331f367170793cf3739f99615afe0e40c1c00214a132d3c8e347fa5c334ccb",
+      "db_size": 1986655,
+      "updated_at": "2026-12-28T05:06:20.445232Z"
     },
     "linux_apps": {
-      "count": 5112,
-      "db_sha256": "3473b020452af97008aad4aa432c5af15194d458c15cc26147b421e02986680c",
-      "db_size": 928055,
-      "updated_at": "2026-12-27T20:36:22.155127Z"
+      "count": 5167,
+      "db_sha256": "bda54d198d90e1f760873cb5b90395110f769d16e29f3d9409c4f950fdc78bd7",
+      "db_size": 932297,
+      "updated_at": "2026-12-28T05:06:22.887719Z"
     },
     "vulnerabilities": {
       "count": 350,
-      "db_sha256": "4449c366ac0993bc58196bf4784612da57a35ba4190188dd68c8d95d6229dc4c",
-      "db_size": 69934,
-      "updated_at": "2026-12-27T20:36:23.503423Z"
+      "db_sha256": "bcb5826195b6a7efe704e3792366882ff8ff08af50e8339d2cb025f26832d094",
+      "db_size": 69936,
+      "updated_at": "2026-12-28T05:06:24.107943Z"
     }
   }
 }
