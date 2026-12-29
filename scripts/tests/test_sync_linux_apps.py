@@ -17,6 +17,7 @@ def test_fetch_appimages_keeps_apps_with_null_metadata() -> None:
                 "name": "No icons",
                 "icons": None,
                 "authors": [{"url": "https://example.org"}],
+                "links": [{"type": "Download", "url": "https://example.org/app"}],
             },
             {
                 "name": "No authors",
@@ -41,6 +42,7 @@ def test_fetch_appimages_keeps_apps_with_null_metadata() -> None:
     assert no_links.categories == []
     assert no_icons.icon_url is None
     assert no_icons.homepage == "https://example.org"
+    assert no_icons.download_url == "https://example.org/app"
     assert no_authors.homepage is None
     assert no_authors.icon_url == "app.svg"
     assert no_authors.categories == ["Office"]
